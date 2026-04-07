@@ -1,0 +1,16 @@
+Nombre,Precio
+GIGABYTE Tarjeta gráfica GeForce RTX 5060 WINDFORC,302
+GIGABYTE Tarjeta gráfica GeForce RTX 5060 AERO OC ,311
+ASUS Dual GeForce RTX™ 5060 8GB GDDR7 Edición Blan,324
+Gigabyte Tarjeta gráfica GeForce RTX 5060 WINDFORC,302
+GIGABYTE Tarjeta gráfica GeForce RTX 5050 WINDFORC,251
+GIGABYTE - Tarjeta gráfica GeForce RTX 5060 Ti Gam,476
+GIGABYTE - Tarjeta gráfica GeForce RTX 5060 Ti Eag,346
+PNY NVIDIA GeForce RTX™ 5060 Epic-X™ ARGB OC Tripl,359
+MSI Tarjeta gráfica Gaming RTX 5060 8G Gaming OC (,346
+ASUS Dual GeForce RTX™ 5060 Ti 16GB GDDR7 Edición ,510
+ASRock Radeon RX 9060 XT Steel Legend - Tarjeta gr,302
+Tarjeta gráfica GIGABYTE GeForce RTX 5060 Eagle OC,311
+Tarjeta gráfica GIGABYTE GeForce RTX 5070 WINDFORC,550
+GIGABYTE Tarjeta gráfica Radeon™ RX 9060 XT Gaming,406
+ASUS ROG Strix G16 (2025) portátil para juegos pan,1.211
